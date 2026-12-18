@@ -15,3 +15,14 @@ int main(){
     }
   return 0;
 }
+
+/*Exercício 02
+Faça um programa que peça um número e então mostre a mensagem "O número informado foi [número]":*/
+
+int main(){
+    int num;
+    printf("Digite um número:");
+    scanf("%d", &num);
+    printf("O número informado foi %d", num);
+    return 0;
+}
