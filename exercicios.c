@@ -26,3 +26,21 @@ int main(){
     printf("O número informado foi %d", num);
     return 0;
 }
+
+/*Exercício 03
+Faça um programa que peça dois números e imprima a soma:*/
+
+int main(){
+    int num1, num2;
+    int soma;
+    
+    puts("Digite o primeiro número: ");
+    scanf("%d", &num1);
+    puts("Digite o segundo número: ");
+    scanf("%d", &num2);
+
+    soma = num1 + num2;
+    printf("A soma dos números informados é %d", soma);
+
+    return 0;
+}
