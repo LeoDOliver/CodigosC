@@ -44,3 +44,15 @@ int main(){
 
     return 0;
 }
+
+
+/*Exercício 04
+Faça um programa que peça as 4 notas bimestrais e mostre a média.*/
+
+int main(){
+    float nota1, nota2, nota3, nota4;
+    float media;
+
+    puts("Digite a primeira nota: ")
+    
+}
