@@ -54,5 +54,23 @@ int main(){
     float media;
 
     puts("Digite a primeira nota: ")
+    scanf("%f", &nota1);
+    
+    puts("Digite a segunda nota: ")
+    scanf("%f", &nota2);
+    
+    puts("Digite a terceira nota: ")
+    scanf("%f", &nota3);
+    
+    puts("Digite a quarta nota: ")
+    scanf("%f", &nota4);
+
+    media = (nota1 + nota2 + nota3 + nota4)/4.0;
+    printf("A media é igual a %.2f", media);
+
+    return 0;
     
 }
+
+/*Exercício 05
+Faça um programa que converta metros para centímetros:*/
