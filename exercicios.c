@@ -74,3 +74,14 @@ int main(){
 
 /*Exercício 05
 Faça um programa que converta metros para centímetros:*/
+
+int main(){
+    int metros, cm;
+    puts("Digite o valor em metros: ");
+    scanf("%d", &metros);
+
+    cm = metros*100;
+    printf("O valor em centímetros é %d", cm);
+
+    return 0;
+}
