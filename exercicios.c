@@ -88,3 +88,17 @@ int main(){
 
 /*Exercício 06
 Faça um programa que peça o raio de um círculo, calcule e mostre sua área:*/
+
+int main(){
+    float A, r;
+    const float pi = 3.14;
+    
+    puts("Digite o raio do círculo: ");
+    scanf("%f",&r);
+    
+    A =  (r*r)*pi;
+    printf("A area é igual a %.2f",A);
+
+    return 0;
+    
+}
